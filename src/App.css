@@ -1,0 +1,60 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #1e3a8a;
+}
+
+.page {
+  min-height: 100vh;
+  padding: 40px;
+  text-align: center;
+  color: white;
+}
+
+button {
+  padding: 15px 25px;
+  margin: 10px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.galleryCard {
+  background: white;
+  color: black;
+  padding: 25px;
+  margin: 20px auto;
+  border-radius: 20px;
+  width: 250px;
+}
+.hero {
+  background: white;
+  color: #1e3a8a;
+  padding: 35px 20px;
+  margin: -40px -40px 35px -40px;
+  text-align: center;
+  border-bottom: 6px solid #93c5fd;
+}
+
+.hero-label {
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #2563eb;
+  margin-bottom: 10px;
+}
+
+.hero h1 {
+  font-size: 44px;
+  margin: 0;
+  color: #1e3a8a;
+}
+
+.hero-text {
+  font-size: 18px;
+  color: #475569;
+  max-width: 650px;
+  margin: 12px auto 0;
+}

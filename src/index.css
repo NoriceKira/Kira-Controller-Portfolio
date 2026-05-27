@@ -1,0 +1,48 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #1e3a8a;
+}
+
+.page {
+  min-height: 100vh;
+  padding: 40px;
+  color: white;
+  text-align: center;
+}
+
+.title {
+  font-size: 40px;
+}
+
+.filterButtons {
+  margin: 30px;
+}
+
+.filterButtons button {
+  margin: 8px;
+  padding: 12px 20px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.selectedText {
+  color: white;
+}
+
+.gallery {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.galleryCard {
+  background: white;
+  color: #0f172a;
+  width: 220px;
+  padding: 25px;
+  border-radius: 20px;
+}
