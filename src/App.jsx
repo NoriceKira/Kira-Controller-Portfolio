@@ -1,8 +1,8 @@
 import { useState } from "react"
 import "./App.css";
-import whiteControllerDrip from "./assets/white-controller-drip.jpg";
-import blueControllerDisney from "./assets/blue-controller-disney.jpg";
-import blackControllerCustom from "./assets/black-controller-custom.jpg";
+import whiteControllerDrip from "./assets/white-controller-drip.JPG";
+import blueControllerDisney from "./assets/blue-controller-disney.JPG";
+import blackControllerCustom from "./assets/black-controller-custom.JPG";
 
 function App() {
   const designs = [
